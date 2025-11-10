@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+    <PackageReference Include="DotNetEnv" Version="3.1.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Added references to Domain and Repository projects for Mongo access -->
+    <ProjectReference Include="..\mydotnet.Domain\mydotnet.Domain.csproj" />
+    <ProjectReference Include="..\mydotnet.Repository\mydotnet.Repository.csproj" />
+    <ProjectReference Include="..\mydotnet.Application\mydotnet.Application.csproj" />
+  </ItemGroup>
+
+</Project>
